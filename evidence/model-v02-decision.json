@@ -1,0 +1,13 @@
+{
+  "choice": "REPAIR_CAPTIONS_AND_AUDIO",
+  "allowed": [
+    "REPAIR_CAPTIONS_AND_AUDIO",
+    "BLOCK"
+  ],
+  "model": {
+    "id": "qwen-local",
+    "raw": "REPAIR_CAPTIONS_AND_AUDIO"
+  },
+  "error": null,
+  "mode": "local model + policy"
+}

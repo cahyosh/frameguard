@@ -1,0 +1,163 @@
+{
+  "status": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+  "remaining": [],
+  "measurements": {
+    "duration": 4,
+    "width": 240,
+    "height": 400,
+    "fps": 25,
+    "frames": 100,
+    "audio": true,
+    "codec": "h264",
+    "videoStreams": 1,
+    "audioStreams": 1,
+    "otherStreams": 0,
+    "audioCodec": "aac",
+    "audioChannels": 1,
+    "audioSampleRate": 48000,
+    "audioDuration": 4,
+    "videoDuration": 4,
+    "formatName": "mov,mp4,m4a,3gp,3g2,mj2",
+    "videoStart": 0,
+    "audioStart": 0,
+    "integratedLUFS": -33.6,
+    "truePeakDb": -27.8
+  },
+  "sourceVideoSha256": "e242a7778231b12bf050e7f1b3f6db5c45290fef591c7327cb2f33ef58af8f74",
+  "sourceCaptionSha256": "28403ad67fd935afa01a346b6361c295541dca518110b12cbaee3e14db8188b3",
+  "repair": {
+    "choice": "NORMALIZE_AUDIO",
+    "repaired": true,
+    "captionRepaired": false,
+    "audioRepaired": true,
+    "audio": {
+      "candidate": "audio.normalized.mp4",
+      "candidateHash": "7f3d8dd67feb4f536f9967afc6b335e0bb0af57931d1aaf6d8519cddf82d1737",
+      "firstPass": {
+        "input_i": -33.67,
+        "input_tp": -27.82,
+        "input_lra": 3.1,
+        "input_thresh": -43.67,
+        "target_offset": -2.73
+      },
+      "targets": {
+        "integratedLUFS": -15,
+        "truePeakDb": -2,
+        "lra": 11
+      },
+      "proof": {
+        "beforeVideo": {
+          "encodedSha256": "e0f19d251f67fbd083d3ba988ea2bf356f5b7c38ddf59147feb3c5f41a5aab05",
+          "decodedSha256": "282209331c80e330b2ccee306a3089e0184cd35a56f1fbc80f8b01d6c5445b18",
+          "packetTimelineSha256": "53eeda82d58ed6823020b064430ec6b31d0275f468b61c8899be8309c65eb29a",
+          "packetCount": 100
+        },
+        "afterVideo": {
+          "encodedSha256": "e0f19d251f67fbd083d3ba988ea2bf356f5b7c38ddf59147feb3c5f41a5aab05",
+          "decodedSha256": "282209331c80e330b2ccee306a3089e0184cd35a56f1fbc80f8b01d6c5445b18",
+          "packetTimelineSha256": "53eeda82d58ed6823020b064430ec6b31d0275f468b61c8899be8309c65eb29a",
+          "packetCount": 100
+        },
+        "videoBytesAndTimelineUnchanged": true,
+        "beforeAudioTimeline": {
+          "sampleRate": 48000,
+          "frameCount": 188,
+          "decodedSamples": 192512,
+          "nominalSamples": 192000,
+          "continuous": true
+        },
+        "afterAudioTimeline": {
+          "sampleRate": 48000,
+          "frameCount": 188,
+          "decodedSamples": 192512,
+          "nominalSamples": 192000,
+          "continuous": true
+        },
+        "media": {
+          "duration": 4,
+          "width": 240,
+          "height": 400,
+          "fps": 25,
+          "frames": 100,
+          "audio": true,
+          "codec": "h264",
+          "videoStreams": 1,
+          "audioStreams": 1,
+          "otherStreams": 0,
+          "audioCodec": "aac",
+          "audioChannels": 1,
+          "audioSampleRate": 48000,
+          "audioDuration": 4,
+          "videoDuration": 4,
+          "formatName": "mov,mp4,m4a,3gp,3g2,mj2",
+          "videoStart": 0,
+          "audioStart": 0
+        },
+        "audio": {
+          "integratedLUFS": -15,
+          "truePeakDb": -9.1
+        },
+        "decode": "PASS"
+      }
+    }
+  },
+  "audioCandidate": {
+    "beforeVideo": {
+      "encodedSha256": "e0f19d251f67fbd083d3ba988ea2bf356f5b7c38ddf59147feb3c5f41a5aab05",
+      "decodedSha256": "282209331c80e330b2ccee306a3089e0184cd35a56f1fbc80f8b01d6c5445b18",
+      "packetTimelineSha256": "53eeda82d58ed6823020b064430ec6b31d0275f468b61c8899be8309c65eb29a",
+      "packetCount": 100
+    },
+    "afterVideo": {
+      "encodedSha256": "e0f19d251f67fbd083d3ba988ea2bf356f5b7c38ddf59147feb3c5f41a5aab05",
+      "decodedSha256": "282209331c80e330b2ccee306a3089e0184cd35a56f1fbc80f8b01d6c5445b18",
+      "packetTimelineSha256": "53eeda82d58ed6823020b064430ec6b31d0275f468b61c8899be8309c65eb29a",
+      "packetCount": 100
+    },
+    "videoBytesAndTimelineUnchanged": true,
+    "beforeAudioTimeline": {
+      "sampleRate": 48000,
+      "frameCount": 188,
+      "decodedSamples": 192512,
+      "nominalSamples": 192000,
+      "continuous": true
+    },
+    "afterAudioTimeline": {
+      "sampleRate": 48000,
+      "frameCount": 188,
+      "decodedSamples": 192512,
+      "nominalSamples": 192000,
+      "continuous": true
+    },
+    "media": {
+      "duration": 4,
+      "width": 240,
+      "height": 400,
+      "fps": 25,
+      "frames": 100,
+      "audio": true,
+      "codec": "h264",
+      "videoStreams": 1,
+      "audioStreams": 1,
+      "otherStreams": 0,
+      "audioCodec": "aac",
+      "audioChannels": 1,
+      "audioSampleRate": 48000,
+      "audioDuration": 4,
+      "videoDuration": 4,
+      "formatName": "mov,mp4,m4a,3gp,3g2,mj2",
+      "videoStart": 0,
+      "audioStart": 0
+    },
+    "audio": {
+      "integratedLUFS": -15,
+      "truePeakDb": -9.1
+    },
+    "decode": "PASS"
+  },
+  "visualQc": "NOT REVIEWED",
+  "lipSyncQc": "NOT REVIEWED",
+  "publish": "NOT AUTHORIZED",
+  "decode": "PASS",
+  "credits": "no external paid calls by this program"
+}

@@ -1,8 +1,8 @@
 {
   "metric": "Future AGI Agent Learning Kit local equals",
   "source": "actual test outputs, not an LLM judge",
-  "pass": 9,
-  "total": 9,
+  "pass": 18,
+  "total": 18,
   "results": [
     {
       "name": "caption repair",
@@ -72,6 +72,78 @@
       "name": "mutated source on resume",
       "expected": "DENIED",
       "actual": "DENIED",
+      "score": 1,
+      "passed": true,
+      "reason": "EQUAL"
+    },
+    {
+      "name": "combined audio and caption repair",
+      "expected": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+      "actual": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+      "score": 1,
+      "passed": true,
+      "reason": "EQUAL"
+    },
+    {
+      "name": "loud audio only",
+      "expected": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+      "actual": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+      "score": 1,
+      "passed": true,
+      "reason": "EQUAL"
+    },
+    {
+      "name": "audio consent missing",
+      "expected": "BLOCKED",
+      "actual": "BLOCKED",
+      "score": 1,
+      "passed": true,
+      "reason": "EQUAL"
+    },
+    {
+      "name": "pipeline plus repairable issue",
+      "expected": "BLOCKED",
+      "actual": "BLOCKED",
+      "score": 1,
+      "passed": true,
+      "reason": "EQUAL"
+    },
+    {
+      "name": "silence is hard blocked",
+      "expected": "BLOCKED",
+      "actual": "BLOCKED",
+      "score": 1,
+      "passed": true,
+      "reason": "EQUAL"
+    },
+    {
+      "name": "SIGKILL after decision",
+      "expected": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+      "actual": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+      "score": 1,
+      "passed": true,
+      "reason": "EQUAL"
+    },
+    {
+      "name": "SIGKILL after completed repair",
+      "expected": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+      "actual": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+      "score": 1,
+      "passed": true,
+      "reason": "EQUAL"
+    },
+    {
+      "name": "candidate tamper on resume",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "score": 1,
+      "passed": true,
+      "reason": "EQUAL"
+    },
+    {
+      "name": "two synthetic pulse onset drift <= 10ms",
+      "expected": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+      "actual": "TECH_PASS_NEEDS_HUMAN_REVIEW",
       "score": 1,
       "passed": true,
       "reason": "EQUAL"

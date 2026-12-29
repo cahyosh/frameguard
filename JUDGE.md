@@ -1,30 +1,14 @@
-# Live judge runbook (2–3 minutes)
+# Live judge runbook (v0.2)
 
-This workflow is a local, limited video production QC agent. It does not generate animation or assert creative quality.
+1. Install Node 22.18+, FFmpeg, ffprobe; in repo run `npm ci --omit=dev --ignore-scripts`.
+2. Choose a truly new local project or synthetic fixture:
+   `npm run judge -- prepare ./judge-combined combined` (refuses existing path).
+3. Set the brief authorization booleans yourself. To prove zero “magic answers,” choose an unseen video and SRT + brief, including a different audio level and caption timing.
+4. `npm run judge -- crash ./judge-combined verify`. This is real SIGKILL in the child after repair is checkpointed. `npm run judge -- inspect ./judge-combined` shows trace counts and candidate SHA, NO VERIFIED QC yet.
+5. `npm run judge -- resume ./judge-combined`, then inspect again. All completed stages have start/end counts 1/1; verify 2/1. Candidate bytes and mtime unchanged; originals unchanged. `QC.json` is technical only; verify audio LUFS/peak + encoded video / decoded frames / video timing digests.
+6. Try a second task with missing consent or pipeline mismatch: `npm run judge -- prepare ./judge-blocked blocked` and `npm run judge -- run ./judge-blocked`. It should report BLOCKED, not make a partial candidate.
+7. For interactive menu: `npm run judge -- menu ./judge-combined`. Use `prepare`, `run`, `crash verify`, `resume`, `inspect`, `quit`. Use a fresh directory for each independent run.
 
-## Reproducible interruption
-Install Node 22.18+, FFmpeg and ffprobe. Then `npm ci --omit=dev --ignore-scripts`. In a new project directory, generate synthetic media:
+To use Qwen truly through Omega, follow README's optional verified model setup. Run the server locally, client in same machine/network namespace; env variables identify actual model/base URL. The report distinguishes real model invocation vs deterministic fallback.
 
-```sh
-node test/fixture.mjs judge-fixture
-FRAMEGUARD_CRASH_AT=measure node src/cli.mjs run judge-fixture
-# Exit by SIGKILL is deliberately expected; do not delete the checkpoint.
-node src/cli.mjs resume judge-fixture
-```
-
-Inspect `judge-fixture/.frameguard/trace.jsonl`: intake started once; measurement started twice. `QC.json` is bound to original media and captions by SHA-256; the corrected caption candidate is separate. A technical pass still requires human review.
-
-For a new challenge, a judge can supply their own local MP4, SRT and brief with the documented schema; the tool uses measured properties and not a table of expected fixture names. Set `allowCaptionTrim: true` only if the judge permits that exact edit. Try a different resolution or unexpected renderer profile, or edit the SRT while interrupted: the verifier blocks a changed source.
-
-## Actual model route
-`./scripts/setup-local-model.sh` (pinned, verified 500 MB download) then `./scripts/serve-local-model.sh` in another terminal; set:
-```sh
-export FRAMEGUARD_LOCAL_MODEL_URL=http://127.0.0.1:18791/v1
-export FRAMEGUARD_LOCAL_MODEL=qwen-local
-npm run demo
-```
-
-The original successful model response is saved in evidence. The default deterministic mode is explicitly not a model run. A model choice cannot override objective defects or creative approval.
-
-## Evaluations
-Run `npm ci --ignore-scripts`, `npm test`, `npm run eval`. The local ALK metric checks exact expected categories against actual outputs. It does not simulate hidden judge results. No remote paid inference or production publication occurs.
+No publishing, no remote services, no paid credits. Not an automatic creative, lip-sync, copyright or renderer-authentication judge. See evidence for actual results.

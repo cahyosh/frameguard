@@ -1,0 +1,35 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> frameguard@0.2.0 test
+> node --test test/qc.test.mjs
+
+✔ approved caption repair preserves MP4 and original SRT (3107.329399ms)
+✔ no consent blocks repair (4376.965836ms)
+✔ pipeline downgrade is blocked even on valid media (2422.020055ms)
+✔ incorrect approved artifact hash is blocked (4211.652445ms)
+✔ valid file never asserts creative or publish QC (4318.204273ms)
+✔ crash after intake; resume in another process; successful node exactly once (16816.883255ms)
+✔ path traversal and symlink escape denied (1644.098274ms)
+✔ different unseen synthetic format and two overlapping cues are repaired (7401.181507ms)
+✔ resume refuses source mutation after intake (7899.063901ms)
+✔ quiet audio and overlapping captions repaired together, both source hashes and video timing preserved (13093.06536ms)
+✔ loud audio only candidate is normalized without re-encoding video or changing captions (14549.060988ms)
+✔ partial consent blocks combined repair rather than silently repairing just one fault (6752.483326ms)
+✔ declared pipeline change cannot be overridden by audio consent (3844.20847ms)
+✔ silent audio is not amplified into a false technical pass (4073.524543ms)
+✔ interrupt after decision before repair preserves completed decision, then performs repair (23720.961521ms)
+✔ interrupt after completed combined repair leaves candidate bytes and completed repair unchanged (26786.417473ms)
+✔ candidate changed while interrupted is rejected on resume, not approved (33148.907044ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 189427.539741
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

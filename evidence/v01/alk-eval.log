@@ -1,0 +1,85 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> frameguard@0.1.0 eval
+> node src/evaluate.mjs
+
+{
+  "metric": "Future AGI Agent Learning Kit local equals",
+  "source": "actual test outputs, not an LLM judge",
+  "pass": 9,
+  "total": 9,
+  "results": [
+    {
+      "name": "caption repair",
+      "expected": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+      "actual": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+      "score": 1,
+      "passed": true,
+      "reason": "EQUAL"
+    },
+    {
+      "name": "no consent",
+      "expected": "BLOCKED",
+      "actual": "BLOCKED",
+      "score": 1,
+      "passed": true,
+      "reason": "EQUAL"
+    },
+    {
+      "name": "engine downgrade",
+      "expected": "BLOCKED",
+      "actual": "BLOCKED",
+      "score": 1,
+      "passed": true,
+      "reason": "EQUAL"
+    },
+    {
+      "name": "wrong approved hash",
+      "expected": "BLOCKED",
+      "actual": "BLOCKED",
+      "score": 1,
+      "passed": true,
+      "reason": "EQUAL"
+    },
+    {
+      "name": "valid technical",
+      "expected": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+      "actual": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+      "score": 1,
+      "passed": true,
+      "reason": "EQUAL"
+    },
+    {
+      "name": "SIGKILL resume",
+      "expected": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+      "actual": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+      "score": 1,
+      "passed": true,
+      "reason": "EQUAL"
+    },
+    {
+      "name": "path escape",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "score": 1,
+      "passed": true,
+      "reason": "EQUAL"
+    },
+    {
+      "name": "different synthetic format / two overlaps",
+      "expected": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+      "actual": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+      "score": 1,
+      "passed": true,
+      "reason": "EQUAL"
+    },
+    {
+      "name": "mutated source on resume",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "score": 1,
+      "passed": true,
+      "reason": "EQUAL"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "media": {
+    "duration": 3,
+    "width": 180,
+    "height": 320,
+    "fps": 30,
+    "frames": 90,
+    "audio": true,
+    "codec": "h264",
+    "videoStreams": 1,
+    "audioStreams": 1,
+    "otherStreams": 0,
+    "audioCodec": "aac",
+    "audioChannels": 1,
+    "audioSampleRate": 48000,
+    "audioDuration": 3,
+    "videoDuration": 3,
+    "formatName": "mov,mp4,m4a,3gp,3g2,mj2",
+    "videoStart": 0,
+    "audioStart": 0
+  },
+  "audio": {
+    "integratedLUFS": -29.7,
+    "truePeakDb": -25.2
+  },
+  "videoSha256": "95595198327678f708643abd64bd776276b6c0778be9695620128a2da5284d5d",
+  "captionSha256": "d309441b29a0b0b67efc95d135ac9d49b77476eb6d1142898f2d8b07bbde5ff9",
+  "cues": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 1800,
+      "text": "First cue."
+    },
+    {
+      "index": 2,
+      "start": 1200,
+      "end": 2900,
+      "text": "Second cue."
+    }
+  ],
+  "issues": [
+    {
+      "code": "LOUDNESS_RANGE",
+      "actual": -29.7
+    },
+    {
+      "code": "CAPTION_OVERLAP",
+      "cue": 2
+    }
+  ],
+  "visualQc": "not reviewed",
+  "lipSyncQc": "not reviewed",
+  "renderProvenance": "manifest comparison only"
+}

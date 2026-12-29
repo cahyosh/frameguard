@@ -31,7 +31,7 @@
     "actual": "TECH_PASS_NEEDS_HUMAN_REVIEW",
     "intakeCalls": 1,
     "measureCalls": 2,
-    "checkpoint": "workflow_checkpoint_d13c1873-878e-4b50-bb0d-5dd2b11a3e35"
+    "checkpoint": "workflow_checkpoint_5effb0ab-b974-4a70-bc8d-211a82db6747"
   },
   {
     "name": "path escape",
@@ -53,5 +53,101 @@
     "name": "mutated source on resume",
     "expected": "DENIED",
     "actual": "DENIED"
+  },
+  {
+    "name": "combined audio and caption repair",
+    "expected": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+    "actual": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+    "originalLUFS": -29.7,
+    "candidateLUFS": -15,
+    "videoProof": {
+      "encodedSha256": "f761247ae4c2b9330923a5dba1b8572ada626ce37799edf370c8e1769e5b02dd",
+      "decodedSha256": "78708746f9d88179cca296fc18e526088a0ba0e1909d0e78e3c4f6ef2fda7e39",
+      "packetTimelineSha256": "fdb4b0fc20cd96d3a37d5e6d01fb09602a0cdda264e99d078a2d6641f1b203b4",
+      "packetCount": 90
+    }
+  },
+  {
+    "name": "loud audio only",
+    "expected": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+    "actual": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+    "originalLUFS": -6.2,
+    "candidateLUFS": -15
+  },
+  {
+    "name": "audio consent missing",
+    "expected": "BLOCKED",
+    "actual": "BLOCKED"
+  },
+  {
+    "name": "pipeline plus repairable issue",
+    "expected": "BLOCKED",
+    "actual": "BLOCKED"
+  },
+  {
+    "name": "silence is hard blocked",
+    "expected": "BLOCKED",
+    "actual": "BLOCKED"
+  },
+  {
+    "name": "SIGKILL after decision",
+    "expected": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+    "actual": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+    "counts": {
+      "intake": {
+        "start": 1,
+        "end": 1
+      },
+      "measure": {
+        "start": 1,
+        "end": 1
+      },
+      "decision": {
+        "start": 1,
+        "end": 1
+      },
+      "repair": {
+        "start": 2,
+        "end": 1
+      },
+      "verify": {
+        "start": 1,
+        "end": 1
+      }
+    }
+  },
+  {
+    "name": "SIGKILL after completed repair",
+    "expected": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+    "actual": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+    "counts": {
+      "intake": {
+        "start": 1,
+        "end": 1
+      },
+      "measure": {
+        "start": 1,
+        "end": 1
+      },
+      "decision": {
+        "start": 1,
+        "end": 1
+      },
+      "repair": {
+        "start": 1,
+        "end": 1
+      },
+      "verify": {
+        "start": 2,
+        "end": 1
+      }
+    },
+    "unchangedCandidate": true
+  },
+  {
+    "name": "candidate tamper on resume",
+    "expected": "DENIED",
+    "actual": "DENIED",
+    "workflowStatus": "failed"
   }
 ]

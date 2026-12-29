@@ -1,0 +1,205 @@
+{
+  "status": "succeeded",
+  "output": {
+    "status": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+    "remaining": [],
+    "measurements": {
+      "duration": 3,
+      "width": 180,
+      "height": 320,
+      "fps": 30,
+      "frames": 90,
+      "audio": true,
+      "codec": "h264",
+      "videoStreams": 1,
+      "audioStreams": 1,
+      "otherStreams": 0,
+      "audioCodec": "aac",
+      "audioChannels": 1,
+      "audioSampleRate": 48000,
+      "audioDuration": 3,
+      "videoDuration": 3,
+      "formatName": "mov,mp4,m4a,3gp,3g2,mj2",
+      "videoStart": 0,
+      "audioStart": 0,
+      "integratedLUFS": -29.7,
+      "truePeakDb": -25.2
+    },
+    "sourceVideoSha256": "95595198327678f708643abd64bd776276b6c0778be9695620128a2da5284d5d",
+    "sourceCaptionSha256": "d309441b29a0b0b67efc95d135ac9d49b77476eb6d1142898f2d8b07bbde5ff9",
+    "repair": {
+      "choice": "REPAIR_CAPTIONS_AND_AUDIO",
+      "repaired": true,
+      "captionRepaired": true,
+      "audioRepaired": true,
+      "candidate": "captions.fixed.srt",
+      "candidateHash": "c9a75230db7c6406ea6705679d29d034783f3545c0ef1238e56e98de705e271e",
+      "audio": {
+        "candidate": "audio.normalized.mp4",
+        "candidateHash": "5f5fcc56e52672cba5ff776481ebbdb626a848c67f3fc4fbc56461e78d3f6ee9",
+        "firstPass": {
+          "input_i": -29.75,
+          "input_tp": -25.23,
+          "input_lra": 0,
+          "input_thresh": -39.75,
+          "target_offset": 0.01
+        },
+        "targets": {
+          "integratedLUFS": -15,
+          "truePeakDb": -2,
+          "lra": 11
+        },
+        "proof": {
+          "beforeVideo": {
+            "encodedSha256": "f761247ae4c2b9330923a5dba1b8572ada626ce37799edf370c8e1769e5b02dd",
+            "decodedSha256": "78708746f9d88179cca296fc18e526088a0ba0e1909d0e78e3c4f6ef2fda7e39",
+            "packetTimelineSha256": "fdb4b0fc20cd96d3a37d5e6d01fb09602a0cdda264e99d078a2d6641f1b203b4",
+            "packetCount": 90
+          },
+          "afterVideo": {
+            "encodedSha256": "f761247ae4c2b9330923a5dba1b8572ada626ce37799edf370c8e1769e5b02dd",
+            "decodedSha256": "78708746f9d88179cca296fc18e526088a0ba0e1909d0e78e3c4f6ef2fda7e39",
+            "packetTimelineSha256": "fdb4b0fc20cd96d3a37d5e6d01fb09602a0cdda264e99d078a2d6641f1b203b4",
+            "packetCount": 90
+          },
+          "videoBytesAndTimelineUnchanged": true,
+          "beforeAudioTimeline": {
+            "sampleRate": 48000,
+            "frameCount": 141,
+            "decodedSamples": 144384,
+            "nominalSamples": 144000,
+            "continuous": true
+          },
+          "afterAudioTimeline": {
+            "sampleRate": 48000,
+            "frameCount": 141,
+            "decodedSamples": 144384,
+            "nominalSamples": 144000,
+            "continuous": true
+          },
+          "media": {
+            "duration": 3,
+            "width": 180,
+            "height": 320,
+            "fps": 30,
+            "frames": 90,
+            "audio": true,
+            "codec": "h264",
+            "videoStreams": 1,
+            "audioStreams": 1,
+            "otherStreams": 0,
+            "audioCodec": "aac",
+            "audioChannels": 1,
+            "audioSampleRate": 48000,
+            "audioDuration": 3,
+            "videoDuration": 3,
+            "formatName": "mov,mp4,m4a,3gp,3g2,mj2",
+            "videoStart": 0,
+            "audioStart": 0
+          },
+          "audio": {
+            "integratedLUFS": -15,
+            "truePeakDb": -10.5
+          },
+          "decode": "PASS"
+        }
+      }
+    },
+    "audioCandidate": {
+      "beforeVideo": {
+        "encodedSha256": "f761247ae4c2b9330923a5dba1b8572ada626ce37799edf370c8e1769e5b02dd",
+        "decodedSha256": "78708746f9d88179cca296fc18e526088a0ba0e1909d0e78e3c4f6ef2fda7e39",
+        "packetTimelineSha256": "fdb4b0fc20cd96d3a37d5e6d01fb09602a0cdda264e99d078a2d6641f1b203b4",
+        "packetCount": 90
+      },
+      "afterVideo": {
+        "encodedSha256": "f761247ae4c2b9330923a5dba1b8572ada626ce37799edf370c8e1769e5b02dd",
+        "decodedSha256": "78708746f9d88179cca296fc18e526088a0ba0e1909d0e78e3c4f6ef2fda7e39",
+        "packetTimelineSha256": "fdb4b0fc20cd96d3a37d5e6d01fb09602a0cdda264e99d078a2d6641f1b203b4",
+        "packetCount": 90
+      },
+      "videoBytesAndTimelineUnchanged": true,
+      "beforeAudioTimeline": {
+        "sampleRate": 48000,
+        "frameCount": 141,
+        "decodedSamples": 144384,
+        "nominalSamples": 144000,
+        "continuous": true
+      },
+      "afterAudioTimeline": {
+        "sampleRate": 48000,
+        "frameCount": 141,
+        "decodedSamples": 144384,
+        "nominalSamples": 144000,
+        "continuous": true
+      },
+      "media": {
+        "duration": 3,
+        "width": 180,
+        "height": 320,
+        "fps": 30,
+        "frames": 90,
+        "audio": true,
+        "codec": "h264",
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "otherStreams": 0,
+        "audioCodec": "aac",
+        "audioChannels": 1,
+        "audioSampleRate": 48000,
+        "audioDuration": 3,
+        "videoDuration": 3,
+        "formatName": "mov,mp4,m4a,3gp,3g2,mj2",
+        "videoStart": 0,
+        "audioStart": 0
+      },
+      "audio": {
+        "integratedLUFS": -15,
+        "truePeakDb": -10.5
+      },
+      "decode": "PASS"
+    },
+    "visualQc": "NOT REVIEWED",
+    "lipSyncQc": "NOT REVIEWED",
+    "publish": "NOT AUTHORIZED",
+    "decode": "PASS",
+    "credits": "no external paid calls by this program"
+  },
+  "steps": [
+    {
+      "nodeId": "input",
+      "status": "succeeded",
+      "error": null
+    },
+    {
+      "nodeId": "intake",
+      "status": "succeeded",
+      "error": null
+    },
+    {
+      "nodeId": "measure",
+      "status": "succeeded",
+      "error": null
+    },
+    {
+      "nodeId": "decision",
+      "status": "succeeded",
+      "error": null
+    },
+    {
+      "nodeId": "repair",
+      "status": "succeeded",
+      "error": null
+    },
+    {
+      "nodeId": "verify",
+      "status": "succeeded",
+      "error": null
+    },
+    {
+      "nodeId": "result",
+      "status": "succeeded",
+      "error": null
+    }
+  ]
+}

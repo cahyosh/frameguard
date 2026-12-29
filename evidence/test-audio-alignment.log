@@ -1,0 +1,10 @@
+{"name":"two synthetic pulse onset drift <= 10ms","expected":"TECH_PASS_NEEDS_HUMAN_REVIEW","actual":"TECH_PASS_NEEDS_HUMAN_REVIEW","originalOnsetMs":[500,2000],"candidateOnsetMs":[500,2000],"absoluteDriftMs":[0,0],"windowMs":5}
+✔ pulse onset timing stays within 10 ms during two-pass normalization (13487.095103ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 28843.751637

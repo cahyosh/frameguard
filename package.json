@@ -1,12 +1,13 @@
 {
   "name": "frameguard",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "type": "module",
   "private": true,
   "scripts": {
-    "test": "node --test test/qc.test.mjs",
+    "test": "node --test --test-concurrency=1 test/qc.test.mjs test/audio-alignment.test.mjs",
     "demo": "node src/demo.mjs",
-    "eval": "node src/evaluate.mjs"
+    "eval": "node src/evaluate.mjs",
+    "judge": "node src/judge.mjs"
   },
   "dependencies": {
     "@future-agi/omega-core": "1.16.0"

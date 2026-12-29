@@ -1,0 +1,95 @@
+{
+  "checkpointPresent": true,
+  "faults": [
+    "verify"
+  ],
+  "counts": {
+    "intake": {
+      "start": 1,
+      "end": 1
+    },
+    "measure": {
+      "start": 1,
+      "end": 1
+    },
+    "decision": {
+      "start": 1,
+      "end": 1
+    },
+    "repair": {
+      "start": 1,
+      "end": 1
+    },
+    "verify": {
+      "start": 2,
+      "end": 1
+    }
+  },
+  "decision": {
+    "choice": "BLOCK",
+    "allowed": [
+      "REPAIR_CAPTIONS_AND_AUDIO",
+      "BLOCK"
+    ],
+    "model": null,
+    "error": "fetch failed",
+    "mode": "deterministic policy (no LLM)"
+  },
+  "repair": {
+    "choice": "BLOCK",
+    "repaired": false,
+    "captionRepaired": false,
+    "audioRepaired": false
+  },
+  "workflowStatus": "succeeded",
+  "qc": {
+    "status": "BLOCKED",
+    "remaining": [
+      {
+        "code": "LOUDNESS_RANGE",
+        "actual": -29.7
+      },
+      {
+        "code": "CAPTION_OVERLAP",
+        "cue": 2
+      }
+    ],
+    "measurements": {
+      "duration": 3,
+      "width": 180,
+      "height": 320,
+      "fps": 30,
+      "frames": 90,
+      "audio": true,
+      "codec": "h264",
+      "videoStreams": 1,
+      "audioStreams": 1,
+      "otherStreams": 0,
+      "audioCodec": "aac",
+      "audioChannels": 1,
+      "audioSampleRate": 48000,
+      "audioDuration": 3,
+      "videoDuration": 3,
+      "formatName": "mov,mp4,m4a,3gp,3g2,mj2",
+      "videoStart": 0,
+      "audioStart": 0,
+      "integratedLUFS": -29.7,
+      "truePeakDb": -25.2
+    },
+    "sourceVideoSha256": "95595198327678f708643abd64bd776276b6c0778be9695620128a2da5284d5d",
+    "sourceCaptionSha256": "d309441b29a0b0b67efc95d135ac9d49b77476eb6d1142898f2d8b07bbde5ff9",
+    "repair": {
+      "choice": "BLOCK",
+      "repaired": false,
+      "captionRepaired": false,
+      "audioRepaired": false
+    },
+    "audioCandidate": null,
+    "visualQc": "NOT REVIEWED",
+    "lipSyncQc": "NOT REVIEWED",
+    "publish": "NOT AUTHORIZED",
+    "decode": "PASS",
+    "credits": "no external paid calls by this program"
+  },
+  "authorization": "NO AUTOMATIC PUBLISH"
+}

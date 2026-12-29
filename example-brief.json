@@ -1,8 +1,24 @@
 {
   "video": "clip.mp4",
   "captions": "captions.srt",
-  "expected": {"width": 1080, "height": 1920, "fps": 30, "duration": 60},
-  "previewProfile": {"engine": "Blender Cycles", "rig": "v1", "material": "pbr-v1", "grade": "warm-v1"},
-  "finalProfile": {"engine": "Blender Cycles", "rig": "v1", "material": "pbr-v1", "grade": "warm-v1"},
-  "allowCaptionTrim": false
+  "expected": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration": 60
+  },
+  "previewProfile": {
+    "engine": "Blender Cycles",
+    "rig": "v1",
+    "material": "pbr-v1",
+    "grade": "warm-v1"
+  },
+  "finalProfile": {
+    "engine": "Blender Cycles",
+    "rig": "v1",
+    "material": "pbr-v1",
+    "grade": "warm-v1"
+  },
+  "allowCaptionTrim": false,
+  "allowAudioNormalize": false
 }
