@@ -1,0 +1,10 @@
+{
+  "choice": "BLOCK",
+  "allowed": [
+    "TRIM_CAPTION_OVERLAP",
+    "BLOCK"
+  ],
+  "model": null,
+  "error": "OmegaRuntimeRunOptions.maxToolCalls must be a positive safe integer when provided.",
+  "mode": "deterministic policy (no LLM)"
+}

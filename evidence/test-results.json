@@ -1,0 +1,57 @@
+[
+  {
+    "name": "caption repair",
+    "expected": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+    "actual": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+    "originalPreserved": true
+  },
+  {
+    "name": "no consent",
+    "expected": "BLOCKED",
+    "actual": "BLOCKED"
+  },
+  {
+    "name": "engine downgrade",
+    "expected": "BLOCKED",
+    "actual": "BLOCKED"
+  },
+  {
+    "name": "wrong approved hash",
+    "expected": "BLOCKED",
+    "actual": "BLOCKED"
+  },
+  {
+    "name": "valid technical",
+    "expected": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+    "actual": "TECH_PASS_NEEDS_HUMAN_REVIEW"
+  },
+  {
+    "name": "SIGKILL resume",
+    "expected": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+    "actual": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+    "intakeCalls": 1,
+    "measureCalls": 2,
+    "checkpoint": "workflow_checkpoint_d13c1873-878e-4b50-bb0d-5dd2b11a3e35"
+  },
+  {
+    "name": "path escape",
+    "expected": "DENIED",
+    "actual": "DENIED"
+  },
+  {
+    "name": "different synthetic format / two overlaps",
+    "expected": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+    "actual": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+    "format": "320x576 24fps 7 seconds",
+    "candidateEnds": [
+      2100,
+      4300,
+      6900
+    ]
+  },
+  {
+    "name": "mutated source on resume",
+    "expected": "DENIED",
+    "actual": "DENIED"
+  }
+]

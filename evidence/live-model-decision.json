@@ -1,0 +1,13 @@
+{
+  "choice": "TRIM_CAPTION_OVERLAP",
+  "allowed": [
+    "TRIM_CAPTION_OVERLAP",
+    "BLOCK"
+  ],
+  "model": {
+    "id": "qwen-local",
+    "raw": "TRIM_CAPTION_OVERLAP"
+  },
+  "error": null,
+  "mode": "local model + policy"
+}

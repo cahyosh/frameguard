@@ -1,0 +1,27 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> frameguard@0.1.0 test
+> node --test test/qc.test.mjs
+
+✔ approved caption repair preserves MP4 and original SRT (4176.531866ms)
+✔ no consent blocks repair (3657.146873ms)
+✔ pipeline downgrade is blocked even on valid media (4423.604934ms)
+✔ incorrect approved artifact hash is blocked (4789.478795ms)
+✔ valid file never asserts creative or publish QC (3493.115438ms)
+✔ crash after intake; resume in another process; successful node exactly once (14261.283085ms)
+✔ path traversal and symlink escape denied (1326.236439ms)
+✔ different unseen synthetic format and two overlapping cues are repaired (6629.402373ms)
+✔ resume refuses source mutation after intake (11365.395935ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 63908.077505
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

@@ -1,0 +1,2 @@
+import fs from 'node:fs/promises';import path from 'node:path';import {fixture} from '../test/fixture.mjs';import {runProject} from './workflow.mjs';
+const dst=path.resolve('demo-'+new Date().toISOString().replace(/[:.]/g,'-'));await fixture(dst);const result=await runProject(dst);console.log(JSON.stringify({project:dst,status:result.status,output:result.output},null,2));if(result.status!=='succeeded')process.exitCode=1;

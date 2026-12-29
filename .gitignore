@@ -1,0 +1,8 @@
+node_modules/
+.local-model/
+.frameguard/
+demo-*/
+*-fixture*/
+.env*
+*.gguf
+*.zip

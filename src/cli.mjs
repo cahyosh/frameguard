@@ -1,0 +1,2 @@
+import {runProject} from './workflow.mjs';
+const [cmd,root]=process.argv.slice(2);if(!['run','resume'].includes(cmd)||!root){console.error('Usage: node src/cli.mjs run|resume <project-dir>');process.exit(2);}try{const r=await runProject(root,{resume:cmd==='resume',crashAt:process.env.FRAMEGUARD_CRASH_AT});console.log(JSON.stringify({status:r.status,output:r.output},null,2));if(r.status!=='succeeded')process.exitCode=1;}catch(e){console.error(e.message);process.exitCode=1;}

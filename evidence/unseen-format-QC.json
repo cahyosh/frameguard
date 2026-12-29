@@ -1,0 +1,28 @@
+{
+  "status": "TECH_PASS_NEEDS_HUMAN_REVIEW",
+  "remaining": [],
+  "measurements": {
+    "duration": 7,
+    "width": 320,
+    "height": 576,
+    "fps": 24,
+    "frames": 168,
+    "audio": true,
+    "codec": "h264",
+    "integratedLUFS": -13.8,
+    "truePeakDb": -5
+  },
+  "sourceVideoSha256": "5674ddd6c38b83bdeb21ba8434c26167f6bdcf31740e768ca85e7e810d2bc855",
+  "sourceCaptionSha256": "20114f4d93f5c3b3652ae0afb799207aa6a5ad05a84a52a5bf5ff1ce83789017",
+  "repair": {
+    "choice": "TRIM_CAPTION_OVERLAP",
+    "repaired": true,
+    "candidate": "captions.fixed.srt",
+    "candidateHash": "9993dcc693be7c197f99a348b035e9d2194e4389a69eb0deb0cba67134a43d5d"
+  },
+  "visualQc": "NOT REVIEWED",
+  "lipSyncQc": "NOT REVIEWED",
+  "publish": "NOT AUTHORIZED",
+  "decode": "PASS",
+  "credits": "no external paid calls by this program"
+}

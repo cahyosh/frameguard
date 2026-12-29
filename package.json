@@ -1,0 +1,17 @@
+{
+  "name": "frameguard",
+  "version": "0.1.1",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/qc.test.mjs",
+    "demo": "node src/demo.mjs",
+    "eval": "node src/evaluate.mjs"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "1.16.0"
+  },
+  "devDependencies": {
+    "@future-agi/agent-learning-kit": "0.4.1"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "media": {
+    "duration": 3,
+    "width": 180,
+    "height": 320,
+    "fps": 30,
+    "frames": 90,
+    "audio": true,
+    "codec": "h264"
+  },
+  "audio": {
+    "integratedLUFS": -13.8,
+    "truePeakDb": -7.4
+  },
+  "videoSha256": "5c0f01f7a13a2425bb761de3e0f31000ce327265f4876110a07f32448e86c1a5",
+  "captionSha256": "d309441b29a0b0b67efc95d135ac9d49b77476eb6d1142898f2d8b07bbde5ff9",
+  "cues": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 1800,
+      "text": "First cue."
+    },
+    {
+      "index": 2,
+      "start": 1200,
+      "end": 2900,
+      "text": "Second cue."
+    }
+  ],
+  "issues": [
+    {
+      "code": "CAPTION_OVERLAP",
+      "cue": 2
+    }
+  ],
+  "visualQc": "not reviewed",
+  "lipSyncQc": "not reviewed",
+  "renderProvenance": "manifest comparison only"
+}
