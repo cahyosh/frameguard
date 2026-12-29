@@ -1,0 +1,23 @@
+[
+  {
+    "command": "node test/fixture.mjs DEMO/judge-fixture",
+    "exit": 0,
+    "seconds": 2.91,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": "node src/cli.mjs run DEMO/judge-fixture",
+    "exit": -9,
+    "seconds": 18.6,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": "node src/cli.mjs resume DEMO/judge-fixture",
+    "exit": 0,
+    "seconds": 13.12,
+    "stdout": "{\n  \"status\": \"succeeded\",\n  \"output\": {\n    \"status\": \"TECH_PASS_NEEDS_HUMAN_REVIEW\",\n    \"remaining\": [],\n    \"measurements\": {\n      \"duration\": 3,\n      \"width\": 180,\n      \"height\": 320,\n      \"fps\": 30,\n      \"frames\": 90,\n      \"audio\": true,\n      \"codec\": \"h264\",\n      \"integratedLUFS\": -13.8,\n      \"truePeakDb\": -7.4\n    },\n    \"sourceVideoSha256\": \"5c0f01f7a13a2425bb761de3e0f31000ce327265f4876110a07f32448e86c1a5\",\n    \"sourceCaptionSha256\": \"d309441b29a0b0b67efc95d135ac9d49b77476eb6d1142898f2d8b07bbde5ff9\",\n    \"repair\": {\n      \"choice\": \"TRIM_CAPTION_OVERLAP\",\n      \"repaired\": true,\n      \"candidate\": \"captions.fixed.srt\",\n      \"candidateHash\": \"c9a75230db7c6406ea6705679d29d034783f3545c0ef1238e56e98de705e271e\"\n    },\n    \"visualQc\": \"NOT REVIEWED\",\n    \"lipSyncQc\": \"NOT REVIEWED\",\n    \"publish\": \"NOT AUTHORIZED\",\n    \"decode\": \"PASS\",\n    \"credits\": \"no external paid calls by this program\"\n  }\n}\n",
+    "stderr": ""
+  }
+]

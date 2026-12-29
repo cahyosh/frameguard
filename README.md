@@ -65,3 +65,7 @@ The ALK evaluator is a dev-only local exact-match metric on the real observed ou
 - ALK: https://github.com/future-agi/agent-learning-kit
 - llama.cpp: https://github.com/ggml-org/llama.cpp/releases/tag/b13793
 - Model: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/tree/9217f5db79a29953eb74d5343926648285ec7e67
+
+## Demonstration
+
+[42-second evidence demo (MP4)](demo/FrameGuard-demo.mp4) · [Raw demo run and QC](demo/README.md) · [Live judge quickstart](JUDGE.md). The demo reconstructs a genuine local SIGKILL/resume with measured evidence; it is not a screen recording.
